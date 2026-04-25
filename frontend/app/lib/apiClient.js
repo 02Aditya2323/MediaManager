@@ -1,4 +1,7 @@
-const API_BASE = (process.env.NEXT_PUBLIC_API_BASE || 'http://localhost:5001').replace(/\/$/, '');
+const API_BASE = (process.env.NEXT_PUBLIC_API_BASE).replace(/\/$/, '');
+
+
+
 
 function parseFileName(disposition, fallback) {
   if (!disposition) {
